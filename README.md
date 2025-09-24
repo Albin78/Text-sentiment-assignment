@@ -23,10 +23,6 @@ The project is organized as follows:
 - `api/`: Contains the FastAPI application.
     - `fastapi.app`: The FastAPI application serving the prediction API.
 
-- `data/`: Contains the cleaned and uncleaned dataset in CSV format.
-    - `cleaned.csv`: Cleaned dataset ready for modeling.
-    - `uncleaned.csv`: Raw dataset.
-
 - `DockerFile.fastapi`: Dockerfile to containerize the FastAPI app and model pipelines.
 
 ## Requirements
