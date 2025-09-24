@@ -1,4 +1,4 @@
-# Text Analysis API
+# Text Analysis
 
 This project provides a machine learning pipeline for sentiment analysis using a **Logistic Regression (LR) model** and **Transformer-based models**. The pipeline supports both model types, and the API allows users to predict sentiment on user-provided text data. The transformer model is more efficient in text analysis than LR model. Ensure fewer training epochs to prevent overfiiting. 
 
