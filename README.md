@@ -6,7 +6,7 @@ This project provides a machine learning pipeline for sentiment analysis using a
 
 The project is organized as follows:
 
-- `project/LR_model/`: Contains the Logistic Regression (LR) model and pipeline.
+- `LR_model/`: Contains the Logistic Regression (LR) model and pipeline.
     - `clean_data.py`: Script for data cleaning.
     - `make_predictions.py`: Script for making predictions.
     - `model.py`: Defines the Logistic Regression model.
@@ -15,23 +15,23 @@ The project is organized as follows:
     - `run_pipeline.py`: Runs the full pipeline, including data cleaning, model training, and evaluation.
     - `EDA.ipynb`: Exploratory Data Analysis for the dataset.
 
-- `project/transformers/`: Contains the Transformer model for prediction.
+- `transformers/`: Contains the Transformer model for prediction.
     - `Transformer_model.ipynb`: Jupyter notebook for training and evaluating a transformer model.
     - `predictions.py`: Script for generating predictions from the transformer model.
     - `run_predictions.py`: Script to run predictions using the transformer model.
 
-- `project/api/`: Contains the FastAPI application.
+- `api/`: Contains the FastAPI application.
     - `fastapi.app`: The FastAPI application serving the prediction API.
 
-- `project/data/`: Contains the cleaned and uncleaned dataset in CSV format.
+- `data/`: Contains the cleaned and uncleaned dataset in CSV format.
     - `cleaned.csv`: Cleaned dataset ready for modeling.
     - `uncleaned.csv`: Raw dataset.
 
-- `project/DockerFile.fastapi`: Dockerfile to containerize the FastAPI app and model pipelines.
+- `DockerFile.fastapi`: Dockerfile to containerize the FastAPI app and model pipelines.
 
 ## Requirements
 
-Make sure to install the necessary dependencies. Use the provided `requirements.txt` in `project/api/` to install dependencies:
+Make sure to install the necessary dependencies. Use the provided `requirements.txt` in `api/` to install dependencies:
 
 
 pip install -r requirements.txt
@@ -73,7 +73,7 @@ json
 The response will be a sentiment prediction, including a label (Negative, Neutral, Positive) and a confidence score.
 
 5. Running the LR Pipeline
-To run the full Logistic Regression pipeline, you can use the script run_pipeline.py in the .venv/LR_model/ folder:
+To run the full Logistic Regression pipeline, you can use the script run_pipeline.py in the LR_model/ folder:
 
 
 Copy code
@@ -81,7 +81,7 @@ python LR_model/run_pipeline.py
 This script will clean the data, train the model, and evaluate its performance.
 
 6. Running the Transformer Model
-To run the transformer model and make predictions, use the run_predictions.py script in the .venv/transformers/ folder:
+To run the transformer model and make predictions, use the run_predictions.py script in the transformers/ folder:
 
 
 Copy code
@@ -89,7 +89,7 @@ python transformers/run_predictions.py
 This will run the transformer model's prediction pipeline.
 
 Docker Setup
-If you'd prefer to run the application in a Docker container, you can build and run the Docker image. The Dockerfile is located in .venv/DockerFile.fastapi.
+If you'd prefer to run the application in a Docker container, you can build and run the Docker image. The Dockerfile is located in DockerFile.fastapi.
 
 1. Build the Docker Image
 From the project root directory, run the following command to build the Docker image:
